@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Кварц и кристаллическая птичка | Суффиксы прилагательных</title>
+<meta name="description" content="Мультурок и интерактивная тренировка суффиксов -чив-, -лив-, -ив-, -ев- с Кварцем и Кварциком.">
+<meta property="og:type" content="website"><meta property="og:title" content="Кварц и кристаллическая птичка">
+<meta property="og:description" content="Мультурок и 45 слов для тренировки суффиксов прилагательных.">
+<meta property="og:image" content="https://lianta9265.github.io/quartz-suffixes/cover.jpg"><meta property="og:url" content="https://lianta9265.github.io/quartz-suffixes/">
+<meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#0c142c">
+<link rel="icon" type="image/svg+xml" href="assets/wand.svg"><link rel="stylesheet" href="style.css">
+</head><body><main>
+<header><div class="brand"><span class="gem">✦</span><span>Кварц и кристаллическая птичка</span></div><nav aria-label="Управление"><button id="homeBtn">⌂ <span>На главную</span></button><button id="ruleBtn">▤ <span>Правило</span></button><button id="errorsBtn">✎ <span>Ошибки</span> <b id="errCount">0</b></button><button id="soundBtn" aria-pressed="false" aria-label="Выключить звук">🔊</button><button id="fullBtn" aria-label="Полноэкранный режим">⛶</button></nav></header>
+<section id="cover" class="stage cover"><img src="cover.jpg" alt="Кварц, Кварцик и кристаллическая певчая птичка. Суффиксы прилагательных."><div class="start"><button class="gold" id="watchBtn">▶ Смотреть мультурок</button><button class="glass" id="trainBtn">✦ К тренировке</button><button class="glass" id="continueBtn" hidden>Продолжить →</button></div></section>
+<section id="movie" class="stage" hidden><video id="film" controls playsinline preload="metadata"></video><div class="movieControls"><span id="chapter"></span><button id="skipBtn">К тренировке →</button></div><div class="movieResume" id="movieResume" hidden><button class="gold" id="resumeBtn">▶ Продолжить просмотр</button></div></section>
+<section id="game" class="stage game" hidden aria-label="Космический учебный зал">
+<div id="scene" class="scene"><img id="idle" src="assets/idle.jpg" alt=""><video id="correctMovie" preload="auto" muted playsinline src="assets/correct.mp4"></video><video id="wrongMovie" preload="auto" muted playsinline src="assets/wrong.mp4"></video><div id="particles" aria-hidden="true"></div></div>
+<section class="board" aria-label="Интерактивная доска">
+<div class="boardHead"><span>Выбери суффикс</span><div class="counter" id="counter"></div></div>
+<div class="progress" aria-label="Прогресс"><div id="bar"></div></div>
+<div class="answers" id="answers">
+<button class="choice chiv" data-suffix="чив" aria-label="Суффикс чив"><span>✧</span><strong>-чив-</strong><span>✧</span></button>
+<button class="choice liv" data-suffix="лив" aria-label="Суффикс лив"><span>✧</span><strong>-лив-</strong><span>✧</span></button>
+<button class="choice iv" data-suffix="ив" aria-label="Суффикс ив"><span>✧</span><strong>-ив-</strong><span>✧</span></button>
+<button class="choice ev" data-suffix="ев" aria-label="Суффикс ев"><span>✧</span><strong>-ев-</strong><span>✧</span></button>
+</div>
+<div class="feedback" id="feedback" role="status" aria-live="polite">Нажми кварцевой палочкой на подходящий суффикс.</div>
+<div class="boardActions"><button id="nextBtn" class="gold" hidden>Дальше →</button><button id="resetBtn" class="quiet">↻ Сначала</button></div>
+<div id="finish" class="finish" hidden><div class="crystal">✦</div><h2>Тренировка завершена!</h2><div id="summary"></div><button class="gold" id="retryBtn">Исправить ошибки</button><button class="glass" id="againBtn">Новая тренировка ↻</button></div>
+</section>
+<div class="wordTray"><div id="word" aria-live="polite"></div><span id="context"></span></div>
+</section>
+<footer>Суффиксы прилагательных <span>•</span> 45 слов</footer>
+<dialog id="ruleDialog"><button class="close" aria-label="Закрыть">×</button><h2>Как не запутаться?</h2><div class="rulegrid"><div class="chiv"><b>-чив-</b><p>Всегда И: доверчивый</p></div><div class="liv"><b>-лив-</b><p>Всегда И: заботливый</p></div><div class="iv"><b>-ив-</b><p>Под ударением: краси́вый. Исключения: ми́лостивый, юро́дивый.</p></div><div class="ev"><b>-ев-</b><p>Без ударения: вермише́левый. Проверяй, не входит ли Л или Ч в корень.</p></div></div><p class="note">Сначала найди корень, затем определяй суффикс.</p></dialog>
+<dialog id="errorDialog"><button class="close" aria-label="Закрыть">×</button><h2>Журнал ошибок</h2><div id="errorList"></div><button id="dialogRetry" class="gold">Исправить ошибки</button></dialog>
+<dialog id="resetDialog"><h2>Начать тренировку заново?</h2><p>Текущий прогресс и журнал ошибок будут сброшены.</p><button id="confirmReset" class="gold">Начать заново</button><button class="close">Отмена</button></dialog>
+</main><script src="data.js"></script><script src="app.js"></script></body></html>
